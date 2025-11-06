@@ -1,0 +1,41 @@
+site_name: WCAG 2.2 AA Accessibility Guide
+site_description: Practical WCAG 2.2 (AA) Design & Development Implementation Guide
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.expand
+    - content.code.copy
+    - content.code.annotate
+  palette:
+    - scheme: default
+      primary: black
+      accent: white
+
+nav:
+  - Home: index.md
+  - UI Guide:
+      - Perceivable: ui/perceivable.md
+      - Operable: ui/operable.md
+      - Understandable: ui/understandable.md
+      - Robust: ui/robust.md
+  - Developer Guide:
+      - Perceivable: dev/perceivable.md
+      - Operable: dev/operable.md
+      - Understandable: dev/understandable.md
+      - Robust: dev/robust.md
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - tables
+  - attr_list
+  - def_list
+  - codehilite:
+      guess_lang: false
+      linenums: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
